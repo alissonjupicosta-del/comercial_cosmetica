@@ -1,0 +1,11 @@
+streamlit
+geopy
+folium
+streamlit-folium
+requests
+pandas
+networkx
+plotly
+openpyxl
+xlsxwriter
+unidecode
